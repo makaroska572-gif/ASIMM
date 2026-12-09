@@ -21,7 +21,7 @@
 | **Документы** | `DOCX`, `PDF`, `TXT`, `MD`, `HTML`, `CSV` | `DOCX`, `PDF`, `TXT`, `MD`, `HTML` |
 
 ### Быстрый старт (Windows)
-1. Скачай **`ASIMM.exe`** из официального релиза: [https://github.com](https://github.com/makaroska572-gif/ASIMM/releases)
+1. Скачай **`ASIMM.exe`** из официального релиза: (https://github.com/makaroska572-gif/ASIMM/releases)
 2. Запусти файл (дополнительная установка Python или кодеков не требуется).
 3. *Примечание:* При первом запуске Windows SmartScreen может выдать предупреждение из-за отсутствия платной цифровой подписи — нажми «Подробнее» → «Выполнить в любом случае».
 
