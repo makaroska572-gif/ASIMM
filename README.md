@@ -2,42 +2,31 @@
 
 # ASIMM
 
-![Downloads](https://shields.io)
 
-![image](https://github.com)
+Автономный офлайн-конвертер на Python с темным интерфейсом для пакетной обработки файлов без рекламы, лимитов и необходимости отправлять данные в сеть.
 
-Офлайн-комбайн на Python с темным интерфейсом для пакетной конвертации файлов без рекламы и ограничений онлайн-сервисов.
+Основные возможности:
 
-### Основные возможности:
-* **Пакетная обработка:** работа с группами файлов одновременно.
-* **Форматы:** поддержка изображений (PNG, JPG, WEBP, BMP, TIFF, ICO, GIF, TGA, PDF), аудио/видео-аудио (MP3, WAV, OGG, FLAC, M4A, AAC, WMA, OPUS, AIFF, AC3) и документов (DOCX, PDF, TXT, MD, HTML).
-* **Управление сохранением:** выбор папки назначения или автосохранение в `Converted_Output`.
-* **Мультиязычность:** переключение RU / EN / ES.
+• Пакетная обработка и прогресс-бар: одновременная работа с множеством файлов.
+• Умная фильтрация и выбор папки: автоматическое определение типов файлов и сохранение в удобное место или в папку Converted_Output.
+• Локализация и обновления: интерфейс на RU, EN и ES, а также встроенная проверка версий через GitHub API.
 
-### Быстрый старт (Windows)
-1. Скачай **`ASIMM.exe`** из раздела **[Releases](https://github.com)**.
-2. Запусти исполняемый файл (Python и сторонние кодеки не требуются).
+Поддерживаемые форматы и запуск:
 
-### Запуск из исходников
-1. Установи зависимости:
-   ```bash
-   pip install customtkinter Pillow imageio-ffmpeg python-docx pypdf fpdf2 markdown
-   ```
-2. Запусти скрипты:
-   ```bash
-   python make_icon.py
-   python converter.py
-   ```
-
----
+• Форматы: поддержка конвертации изображений, аудио/видео (извлечение дорожек) и документов (DOCX, PDF, TXT, MD, HTML). Полную и подробную матрицу форматов можно посмотреть в исходном файле репозитория.
+• Запуск в Windows: скачай готовый ASIMM.exe из раздела Releases. При срабатывании SmartScreen выбери «Выполнить в любом случае».
+• Для разработчиков: установка через pip и сборка через PyInstaller описаны в исходном коде репозитория.
 
 # ASIMM (English)
 
-An offline batch file converter built with Python and a clean dark UI.
+An offline, lightweight batch converter built in Python with a clean dark UI, designed to process images, audio, and documents locally without ads or file size limits.
 
-### Features:
-* Batch processing for images, audio/video tracks, and documents.
-* Custom output directory options and multi-language support (RU, EN, ES).
+Key Features:
 
-### Quick Start
-Download **`ASIMM.exe`** from **[Releases](https://github.com)** and run locally.
+• Batch processing & smart detection: process multiple files simultaneously with auto-sorting by type.
+• Flexible output & UI: custom save paths, multi-language support (RU, EN, ES), and GitHub update notifications.
+
+Supported Formats & Quick Start:
+
+• Formats: extensive support for images, audio extraction from video, and document conversion. Full technical format tables are available in the repository.
+• Quick Start: download ASIMM.exe from the Releases page and run it directly on Windows.
