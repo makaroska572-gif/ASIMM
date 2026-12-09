@@ -16,7 +16,7 @@
 ---
 
 ### Как запустить (для обычных пользователей Windows)
-1. Заходишь справа в раздел **[Releases](../../releases)** и качаешь **`ASIMM.exe`**.
+1. Заходишь справа в раздел **[Releases](https://github.com)** и качаешь **`ASIMM.exe`**.
 2. Запускаешь двойным кликом. Устанавливать Python или какие-то кодеки не нужно — всё уже зашито внутрь.
 
 *(Windows SmartScreen может ругнуться при первом запуске, потому что у проги нет платной подписи Microsoft. Жмешь «Подробнее» -> «Выполнить в любом случае»).*
@@ -52,4 +52,4 @@ Everything runs locally on your PC. Drop a bunch of files -> pick a format -> do
 * **Languages:** instant switch between **RU**, **EN**, and **ES** in the top-right corner.
 
 ### Quick Start (Windows)
-Download **`ASIMM.exe`** from **[Releases](../../releases)** and double-click to run. No Python or extra codecs required.
+Download **`ASIMM.exe`** from **[Releases](https://github.com)** and double-click to run. No Python or extra codecs required.
